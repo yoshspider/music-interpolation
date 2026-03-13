@@ -1,0 +1,31 @@
+# python
+
+__pycache__/
+
+*.pyc
+
+
+
+# environments
+
+.conda/
+
+music_env/
+
+
+
+# ML artifacts
+
+*.pt
+
+*.pth
+
+
+
+# datasets
+
+fma_medium/
+
+fma_metadata/
+
+spectrograms/
